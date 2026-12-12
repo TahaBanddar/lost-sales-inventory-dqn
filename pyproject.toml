@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lost-sales-inventory-dqn"
+version = "1.0.0"
+description = "Exact Dynamic Programming and Deep Q-Network variants for Lost-Sales Inventory Control with Lead Time"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "gymnasium>=0.29",
+    "torch>=2.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["inventory_rl*", "hw2kit*"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "src"]
+testpaths = ["tests"]

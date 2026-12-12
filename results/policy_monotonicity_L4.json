@@ -1,0 +1,92 @@
+{
+  "optimal_average_cost_policy": {
+    "on_hand_inventory": {
+      "nonincreasing": true,
+      "slope_in_minus1_0": true,
+      "mean_absolute_sensitivity": 0.15219133483596292,
+      "min_difference": -1.0,
+      "max_difference": 0.0,
+      "nonincreasing_violation_count": 0,
+      "slope_bound_violation_count": 0
+    },
+    "oldest_pipeline_order": {
+      "nonincreasing": true,
+      "slope_in_minus1_0": true,
+      "mean_absolute_sensitivity": 0.18472407358037857,
+      "min_difference": -1.0,
+      "max_difference": 0.0,
+      "nonincreasing_violation_count": 0,
+      "slope_bound_violation_count": 0
+    },
+    "middle_pipeline_order": {
+      "nonincreasing": true,
+      "slope_in_minus1_0": true,
+      "mean_absolute_sensitivity": 0.23463076512929884,
+      "min_difference": -1.0,
+      "max_difference": 0.0,
+      "nonincreasing_violation_count": 0,
+      "slope_bound_violation_count": 0
+    },
+    "newest_pipeline_order": {
+      "nonincreasing": true,
+      "slope_in_minus1_0": true,
+      "mean_absolute_sensitivity": 0.30925086643561717,
+      "min_difference": -1.0,
+      "max_difference": 0.0,
+      "nonincreasing_violation_count": 0,
+      "slope_bound_violation_count": 0
+    },
+    "sensitivity_order_matches_theory": false,
+    "axis_sensitivities": {
+      "on_hand_inventory": 0.15219133483596292,
+      "oldest_pipeline_order": 0.18472407358037857,
+      "middle_pipeline_order": 0.23463076512929884,
+      "newest_pipeline_order": 0.30925086643561717
+    }
+  },
+  "best_validation_selected_F_policy": {
+    "on_hand_inventory": {
+      "nonincreasing": false,
+      "slope_in_minus1_0": false,
+      "mean_absolute_sensitivity": 0.21407463060355622,
+      "min_difference": -5.0,
+      "max_difference": 5.0,
+      "nonincreasing_violation_count": 121,
+      "slope_bound_violation_count": 2665
+    },
+    "oldest_pipeline_order": {
+      "nonincreasing": false,
+      "slope_in_minus1_0": false,
+      "mean_absolute_sensitivity": 0.21258331111703546,
+      "min_difference": -5.0,
+      "max_difference": 3.0,
+      "nonincreasing_violation_count": 119,
+      "slope_bound_violation_count": 2455
+    },
+    "middle_pipeline_order": {
+      "nonincreasing": false,
+      "slope_in_minus1_0": false,
+      "mean_absolute_sensitivity": 0.2760063982937883,
+      "min_difference": -5.0,
+      "max_difference": 3.0,
+      "nonincreasing_violation_count": 83,
+      "slope_bound_violation_count": 3257
+    },
+    "newest_pipeline_order": {
+      "nonincreasing": false,
+      "slope_in_minus1_0": false,
+      "mean_absolute_sensitivity": 0.2967741935483871,
+      "min_difference": -5.0,
+      "max_difference": 2.0,
+      "nonincreasing_violation_count": 38,
+      "slope_bound_violation_count": 3466
+    },
+    "sensitivity_order_matches_theory": false,
+    "axis_sensitivities": {
+      "on_hand_inventory": 0.21407463060355622,
+      "oldest_pipeline_order": 0.21258331111703546,
+      "middle_pipeline_order": 0.2760063982937883,
+      "newest_pipeline_order": 0.2967741935483871
+    }
+  }
+}

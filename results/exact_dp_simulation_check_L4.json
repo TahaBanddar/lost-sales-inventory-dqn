@@ -1,0 +1,6 @@
+{
+  "exact_stationary_average_cost": 6.835941810235743,
+  "simulation_mean_cost": 6.842054,
+  "simulation_se_cost": 0.013667471821811052,
+  "simulation_minus_exact": 0.006112189764256648
+}

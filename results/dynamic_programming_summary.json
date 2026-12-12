@@ -1,0 +1,121 @@
+{
+  "average_cost_benchmarks_p9": {
+    "1": {
+      "g_star": 5.43821920101108,
+      "states": 31,
+      "iterations": 17,
+      "runtime_sec": 0.0012243999999554944
+    },
+    "2": {
+      "g_star": 6.093642178225508,
+      "states": 341,
+      "iterations": 25,
+      "runtime_sec": 0.040025600000262784
+    },
+    "3": {
+      "g_star": 6.531370890812667,
+      "states": 3751,
+      "iterations": 31,
+      "runtime_sec": 0.2188256999997975
+    },
+    "4": {
+      "g_star": 6.835941810311127,
+      "states": 41261,
+      "iterations": 50,
+      "runtime_sec": 8.78518620000068
+    }
+  },
+  "discounted_L4": {
+    "0.8": {
+      "gamma": 0.8,
+      "average_cost_of_discounted_optimal_policy": 6.870142873539295,
+      "mean_abs_max_Q_on_visited_states": 34.35071436480664,
+      "weighted_median_action_gap": 0.05736668027753211,
+      "iterations": 103,
+      "runtime_sec": 16.590051900000617
+    },
+    "0.9": {
+      "gamma": 0.9,
+      "average_cost_of_discounted_optimal_policy": 6.849413206949599,
+      "mean_abs_max_Q_on_visited_states": 68.49413206139815,
+      "weighted_median_action_gap": 0.09356431016199451,
+      "iterations": 216,
+      "runtime_sec": 34.83395550000023
+    },
+    "0.95": {
+      "gamma": 0.95,
+      "average_cost_of_discounted_optimal_policy": 6.839620371048751,
+      "mean_abs_max_Q_on_visited_states": 136.79240740333336,
+      "weighted_median_action_gap": 0.1147030090712633,
+      "iterations": 443,
+      "runtime_sec": 70.87458129999959
+    },
+    "0.99": {
+      "gamma": 0.99,
+      "average_cost_of_discounted_optimal_policy": 6.835967938230854,
+      "mean_abs_max_Q_on_visited_states": 683.5967937257864,
+      "weighted_median_action_gap": 0.13756012691624164,
+      "iterations": 2255,
+      "runtime_sec": 397.69291390000035
+    }
+  },
+  "stationary_average_cost_L4": 6.835941810235743,
+  "exact_dp_simulation_check_L4": {
+    "exact_stationary_average_cost": 6.835941810235743,
+    "simulation_mean_cost": 6.842054,
+    "simulation_se_cost": 0.013667471821811052,
+    "simulation_minus_exact": 0.006112189764256648
+  },
+  "state_space_runtime_memory_scaling": [
+    {
+      "L": 1,
+      "states": 31,
+      "rvi_iterations": 17,
+      "runtime_sec": 0.0012243999999554944,
+      "runtime_per_state_iteration_sec": 2.3233396583595718e-06,
+      "g_star": 5.43821920101108,
+      "memory_estimate_gib": 6.143748760223389e-05,
+      "estimate_type": "measured array sizes plus Bellman working arrays"
+    },
+    {
+      "L": 2,
+      "states": 341,
+      "rvi_iterations": 25,
+      "runtime_sec": 0.040025600000262784,
+      "runtime_per_state_iteration_sec": 4.695085044019095e-06,
+      "g_star": 6.093642178225508,
+      "memory_estimate_gib": 0.00017530471086502075,
+      "estimate_type": "measured array sizes plus Bellman working arrays"
+    },
+    {
+      "L": 3,
+      "states": 3751,
+      "rvi_iterations": 31,
+      "runtime_sec": 0.2188256999997975,
+      "runtime_per_state_iteration_sec": 1.8818697809598946e-06,
+      "g_star": 6.531370890812667,
+      "memory_estimate_gib": 0.0019562989473342896,
+      "estimate_type": "measured array sizes plus Bellman working arrays"
+    },
+    {
+      "L": 4,
+      "states": 41261,
+      "rvi_iterations": 50,
+      "runtime_sec": 8.78518620000068,
+      "runtime_per_state_iteration_sec": 4.2583486585398705e-06,
+      "g_star": 6.835941810311127,
+      "memory_estimate_gib": 0.02182670682668686,
+      "estimate_type": "measured array sizes plus Bellman working arrays"
+    },
+    {
+      "L": 8,
+      "states": 604102301,
+      "rvi_iterations": 98,
+      "runtime_sec": 252102.86586225152,
+      "runtime_per_state_iteration_sec": 4.2583486585398705e-06,
+      "g_star": null,
+      "memory_estimate_gib": 337.56846617907286,
+      "estimate_type": "extrapolated lower-bound working set; not an allocation test"
+    }
+  ]
+}

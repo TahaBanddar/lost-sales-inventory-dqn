@@ -1,0 +1,92 @@
+{
+  "config": "F",
+  "run_label": "F",
+  "ablation": null,
+  "L": 2,
+  "seed": 0,
+  "total_steps": 150000,
+  "best_step": 30000,
+  "last_step": 150000,
+  "best_validation_cost": 6.4167749999999995,
+  "selected_checkpoint_test": {
+    "mean_cost": 6.346424,
+    "se_cost": 0.009813685648113983,
+    "std_cost": 0.02194406821899695
+  },
+  "last_checkpoint_test": {
+    "mean_cost": 6.601594,
+    "se_cost": 0.014985947617685088,
+    "std_cost": 0.03350959758039489
+  },
+  "oscillation_all": 0.04876388888888902,
+  "oscillation_second_half": 0.018485000000000085,
+  "n_gradient_updates": 145001,
+  "runtime_sec": 1123.5549793243408,
+  "best_checkpoint_path": "q1_results\\checkpoints\\best_config_F_L2_seed0.pt",
+  "last_checkpoint_path": "q1_results\\checkpoints\\last_config_F_L2_seed0.pt",
+  "eval_history": [
+    {
+      "step": 15000,
+      "validation_mean_cost": 6.5382,
+      "validation_se_cost": 0.003699999999999814
+    },
+    {
+      "step": 30000,
+      "validation_mean_cost": 6.4167749999999995,
+      "validation_se_cost": 0.004074999999999829
+    },
+    {
+      "step": 45000,
+      "validation_mean_cost": 6.4167749999999995,
+      "validation_se_cost": 0.00847500000000023
+    },
+    {
+      "step": 60000,
+      "validation_mean_cost": 6.542725,
+      "validation_se_cost": 0.01267499999999977
+    },
+    {
+      "step": 75000,
+      "validation_mean_cost": 6.6418,
+      "validation_se_cost": 0.010499999999999954
+    },
+    {
+      "step": 90000,
+      "validation_mean_cost": 6.69875,
+      "validation_se_cost": 0.0013000000000000787
+    },
+    {
+      "step": 105000,
+      "validation_mean_cost": 6.71265,
+      "validation_se_cost": 0.00354999999999972
+    },
+    {
+      "step": 120000,
+      "validation_mean_cost": 6.71265,
+      "validation_se_cost": 0.00354999999999972
+    },
+    {
+      "step": 135000,
+      "validation_mean_cost": 6.691075,
+      "validation_se_cost": 0.013174999999999935
+    },
+    {
+      "step": 150000,
+      "validation_mean_cost": 6.691075,
+      "validation_se_cost": 0.013174999999999935
+    }
+  ],
+  "selected_checkpoint_exact_average_cost": 6.3398797907768705,
+  "optimal_average_cost_benchmark": 6.093642178225508,
+  "selected_checkpoint_optimality_gap_percent": 4.04089385870483,
+  "last_checkpoint_exact_average_cost": 6.598315925264149,
+  "last_checkpoint_optimality_gap_percent": 8.28197213223314,
+  "test_cost_difference_vs_base_stock": {
+    "selected_checkpoint": 0.03217400000000037,
+    "last_checkpoint": 0.28734400000000093
+  },
+  "test_cost_difference_vs_capped_base_stock": {
+    "selected_checkpoint": 0.22338600000000053,
+    "last_checkpoint": 0.4785560000000011
+  }
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "config": "A",
+    "L": 4,
+    "n_seeds": 3,
+    "validation_mean": 7.05735,
+    "validation_sd": 0.03900397415648783,
+    "selected_test_mean": 7.0074906666666665,
+    "selected_test_sd_across_seeds": 0.034231264442514064,
+    "last_test_mean": 7.143795333333333,
+    "last_test_sd_across_seeds": 0.08360784418541943
+  },
+  {
+    "config": "B",
+    "L": 4,
+    "n_seeds": 3,
+    "validation_mean": 7.043808333333334,
+    "validation_sd": 0.05830841670233703,
+    "selected_test_mean": 6.991558,
+    "selected_test_sd_across_seeds": 0.043725484056782705,
+    "last_test_mean": 7.257143999999999,
+    "last_test_sd_across_seeds": 0.1353091123465081
+  },
+  {
+    "config": "C",
+    "L": 4,
+    "n_seeds": 3,
+    "validation_mean": 7.021391666666666,
+    "validation_sd": 0.026778458382314355,
+    "selected_test_mean": 6.968411333333333,
+    "selected_test_sd_across_seeds": 0.020697869874297017,
+    "last_test_mean": 7.714231333333334,
+    "last_test_sd_across_seeds": 0.5664778008901434
+  },
+  {
+    "config": "D",
+    "L": 4,
+    "n_seeds": 3,
+    "validation_mean": 7.022658333333332,
+    "validation_sd": 0.06959193709283668,
+    "selected_test_mean": 6.978134666666667,
+    "selected_test_sd_across_seeds": 0.0538208111917067,
+    "last_test_mean": 7.363478000000001,
+    "last_test_sd_across_seeds": 0.20698948985878513
+  },
+  {
+    "config": "E",
+    "L": 4,
+    "n_seeds": 3,
+    "validation_mean": 7.027233333333334,
+    "validation_sd": 0.04850985295105896,
+    "selected_test_mean": 6.9889866666666665,
+    "selected_test_sd_across_seeds": 0.04347050541842518,
+    "last_test_mean": 7.0369,
+    "last_test_sd_across_seeds": 0.06574862228214323
+  },
+  {
+    "config": "F",
+    "L": 4,
+    "n_seeds": 3,
+    "validation_mean": 7.097366666666667,
+    "validation_sd": 0.07023580965813214,
+    "selected_test_mean": 7.058422,
+    "selected_test_sd_across_seeds": 0.06635789788713933,
+    "last_test_mean": 7.106367333333334,
+    "last_test_sd_across_seeds": 0.051654815703217595
+  },
+  {
+    "config": "F",
+    "L": 2,
+    "n_seeds": 3,
+    "validation_mean": 6.332358333333333,
+    "validation_sd": 0.07441666620007462,
+    "selected_test_mean": 6.268504,
+    "selected_test_sd_across_seeds": 0.06965209498643955,
+    "last_test_mean": 6.427261333333334,
+    "last_test_sd_across_seeds": 0.1622652002905532
+  },
+  {
+    "config": "F",
+    "L": 8,
+    "n_seeds": 3,
+    "validation_mean": 7.804791666666667,
+    "validation_sd": 0.05556500884849538,
+    "selected_test_mean": 7.700224666666666,
+    "selected_test_sd_across_seeds": 0.06199641584263855,
+    "last_test_mean": 7.724647333333333,
+    "last_test_sd_across_seeds": 0.07412058114540952
+  }
+]
